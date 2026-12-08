@@ -1,73 +1,36 @@
-1. NOTICE PERIOD IN THE LEASE
+Manar Ahmad
+27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta
 
-According to Article 6.1 of the tenancy agreement,
-the tenant must give THREE (3) MONTHS' notice
-to terminate the tenancy.
+Vogsphere Lettings
+Mr Plurg Jeltzbaum
+Deputy Assistant Director of Forms
+Office 4812-B, Administrative Tower
+No. 9, Vogsphere
 
-Notice must be given by recorded delivery with
-acknowledgement of receipt, by bailiff's notice,
-or delivered by hand against a signed receipt.
+Sent by: Recorded delivery with acknowledgement of receipt
 
-2. REDUCED NOTICE PERIOD
+Subject: Notice of Termination of Tenancy — Request for Reduced One-Month Notice Period
 
-- Possible: yes
-- Reason(s):
-  1. The rented property is located in Light City,
-     Ursa Minor Beta, which is explicitly listed
-     as a high-demand rental area in the Housing
-     Code appendix.
-  2. The tenant is relocating with their employer,
-     Lumio, to Magrathea. Employer relocation is
-     an additional qualifying reason, provided
-     supporting evidence is supplied.
+Light City, 8 December 7419
 
-- Article(s) of the Housing Code:
-  Article L-213: Allows a reduced one-month notice
-  period for tenants living in a high-demand rental
-  area or relocated by their employer.
+Dear Mr Jeltzbaum,
 
-  Article L-212: Establishes the standard
-  three-month notice period.
+I am writing to formally notify you of my intention to terminate my tenancy agreement with Vogsphere Lettings (File No. VG-27-004812).
 
-3. EARLIEST DEPARTURE
+Under Article L-213 of the Galactic Union Housing Code, I am entitled to a reduced one-month notice period because my rented property is located in Light City, Ursa Minor Beta, which is listed as a high-demand rental area in the appendix to the Housing Code.
 
-- Letter sent: today (8 December 7419)
-- Estimated receipt by the landlord: in 3 days
-- Earliest possible departure: in 1 month and 3 days
-- Compatible with the move in 5 weeks: yes
-- Explanation:
+Furthermore, I am relocating with my employer, Lumio, to Magrathea in five weeks. Employer relocation is an additional qualifying reason for the reduced notice period under Article L-213. I will provide supporting evidence of this relocation with this notice.
 
-  Under Article L-214, the notice period starts
-  on the day the landlord receives the notice,
-  not the day it is sent.
+In accordance with Article L-214, I understand that the notice period begins on the date you receive this letter.
 
-  Assuming the landlord receives the letter
-  within 3 days, the one-month notice period
-  will end approximately 33 days from today.
+Under Article L-215, I understand that I am only responsible for rent and service charges for the duration of the notice period, unless a new tenant occupies the property earlier with your agreement.
 
-  The household plans to move to Magrathea in
-  5 weeks (35 days), so the departure is
-  compatible with the planned move.
+I kindly request written confirmation of receipt of this notice and arrangements for the final joint inventory of fixtures and the return of my security deposit.
 
-  Under Article L-215, the tenant only owes rent
-  and charges for the duration of the notice
-  period, unless a new tenant occupies the property
-  earlier with the landlord's agreement.
+Thank you for your cooperation.
 
-  Note: The estimated 3-day delivery time is an
-  assumption, not a deadline specified in the
-  provided documents. The actual departure date
-  depends on the landlord's receipt date.
+Yours sincerely,
 
-4. FORBIDDEN CLAUSES
+Manar Ahmad
 
-| Lease clause (article) | What it says | Housing Code article that forbids it |
-|------------------------|--------------|--------------------------------------|
-| Article 4.1 | Requires rent to be paid exclusively by direct debit. | Article L-220(a) |
-| Article 4.2 | Imposes a late-payment penalty of 10% of the rent per week of delay. | Article L-220(b) |
-| Article 7.3 | Requires the tenant to insure the property exclusively with VOGON INSURANCE. | Article L-220(d) |
-| Article 7.5 | Completely forbids keeping any pets in the home. | Article L-220(c) |
-
-All these clauses are deemed unwritten and
-have no legal effect. The rest of the tenancy
-agreement remains valid.
+[Signature]
