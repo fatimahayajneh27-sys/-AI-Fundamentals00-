@@ -1,0 +1,73 @@
+1. NOTICE PERIOD IN THE LEASE
+
+According to Article 6.1 of the tenancy agreement,
+the tenant must give THREE (3) MONTHS' notice
+to terminate the tenancy.
+
+Notice must be given by recorded delivery with
+acknowledgement of receipt, by bailiff's notice,
+or delivered by hand against a signed receipt.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s):
+  1. The rented property is located in Light City,
+     Ursa Minor Beta, which is explicitly listed
+     as a high-demand rental area in the Housing
+     Code appendix.
+  2. The tenant is relocating with their employer,
+     Lumio, to Magrathea. Employer relocation is
+     an additional qualifying reason, provided
+     supporting evidence is supplied.
+
+- Article(s) of the Housing Code:
+  Article L-213: Allows a reduced one-month notice
+  period for tenants living in a high-demand rental
+  area or relocated by their employer.
+
+  Article L-212: Establishes the standard
+  three-month notice period.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today (8 December 7419)
+- Estimated receipt by the landlord: in 3 days
+- Earliest possible departure: in 1 month and 3 days
+- Compatible with the move in 5 weeks: yes
+- Explanation:
+
+  Under Article L-214, the notice period starts
+  on the day the landlord receives the notice,
+  not the day it is sent.
+
+  Assuming the landlord receives the letter
+  within 3 days, the one-month notice period
+  will end approximately 33 days from today.
+
+  The household plans to move to Magrathea in
+  5 weeks (35 days), so the departure is
+  compatible with the planned move.
+
+  Under Article L-215, the tenant only owes rent
+  and charges for the duration of the notice
+  period, unless a new tenant occupies the property
+  earlier with the landlord's agreement.
+
+  Note: The estimated 3-day delivery time is an
+  assumption, not a deadline specified in the
+  provided documents. The actual departure date
+  depends on the landlord's receipt date.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires rent to be paid exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Imposes a late-payment penalty of 10% of the rent per week of delay. | Article L-220(b) |
+| Article 7.3 | Requires the tenant to insure the property exclusively with VOGON INSURANCE. | Article L-220(d) |
+| Article 7.5 | Completely forbids keeping any pets in the home. | Article L-220(c) |
+
+All these clauses are deemed unwritten and
+have no legal effect. The rest of the tenancy
+agreement remains valid.

@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: Write me an email for my boss
+- Result: Asked a general follow-up question / wrote a generic meeting email instead of a specific one.
+- Improved prompt: You are a project manager at Lumio. Write a professional email to your manager Marek asking about the company's relocation to Magrathea in 5 weeks. Ask about the exact moving date, what employees need to prepare, and whether the company will cover moving expenses.
+- Result: Produced a clear, targeted email to Marek covering the moving date, preparations, and expenses.
+- What made the difference: Adding role, recipient, timeline, and specific questions.
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: Generic dinner suggestions and follow-up options.
+- Improved prompt: A quick, easy dinner for 4 people, including 2 kids, with minimal cleanup.
+- Result: Recommended One-Pan Cheesy Chicken & Rice with ingredients, steps, and kid-friendly side/seasoning tips.
+- What made the difference: Specifying household size, kids, quick prep, and minimal cleanup.
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: Gave a formal explanation covering how pensions work, contributors, types, an example, and salary vs. pension.
+- Improved prompt: Explain pensions simply to my 9-year-old child, who is asking why their grandmother doesn't work anymore.
+- Result: Gave a simple, kid-friendly explanation using a piggy bank analogy and explaining why grandma no longer works.
+- What made the difference: Specifying the audience (9-year-old child) and context (why grandma no longer works).
